@@ -1,8 +1,7 @@
 import Lib.*;
 import Lib.Discount.*;
 
-public class App{
-
+public class App {
     private static int passedCount = 0;
     private static int failedCount = 0;
 
